@@ -1,0 +1,5 @@
+mod_output/
+*.obj
+*.res
+*.pdb
+*.log

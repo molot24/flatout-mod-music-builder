@@ -6,7 +6,8 @@ No `ffmpeg.exe` or external DLLs required — audio decoding and Ogg Vorbis enco
 
 ---
 
-<img width="906" height="593" alt="21221" src="https://github.com/user-attachments/assets/6b1c45c1-f372-4e24-bb6e-0cdfebeb4c28" />
+<img width="906" height="593" alt="image" src="https://github.com/user-attachments/assets/f98fdbd0-8690-475b-a424-360a8fcab9f7" />
+
 
 ---
 

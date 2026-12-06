@@ -6,6 +6,10 @@ No `ffmpeg.exe` or external DLLs required — audio decoding and Ogg Vorbis enco
 
 ---
 
+<img width="906" height="593" alt="21221" src="https://github.com/user-attachments/assets/6b1c45c1-f372-4e24-bb6e-0cdfebeb4c28" />
+
+---
+
 ## Features
 
 - **Standalone Audio Conversion**: Converts `.mp3`, `.wav`, and `.flac` directly to **Ogg Vorbis (`.ogg`, 44.1 kHz, VBR q5)** using embedded `dr_libs` + `libogg` / `libvorbis`. Existing `.ogg` files are copied without re-encoding.
